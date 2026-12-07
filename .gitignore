@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+backend/.env
+backend/db.sqlite3
+backend/staticfiles/
+
+# Node
+frontend/node_modules/
+frontend/dist/
+
+# Editor / SO
+.vscode/
+.idea/
+Thumbs.db
+.DS_Store
+backend/.credenciales_locales.txt
+
+# Documentos de la empresa que están en la carpeta pero no son parte del código
+*.pdf
+.claude/settings.local.json
+
+subir_a_github/
